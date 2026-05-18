@@ -34,3 +34,14 @@ public:
 
     virtual ~RekeningBank() {}
 };
+
+// Rekening Syariah
+class RekeningSyariah : public RekeningBank {
+public:
+    RekeningSyariah(string nama, double saldoAwal)
+        : RekeningBank(nama, saldoAwal) {}
+
+    void potongAdmin() override {
+        cout << "Rekening Syariah bebas biaya admin." << endl;
+    }
+};
