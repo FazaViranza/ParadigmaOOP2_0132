@@ -7,3 +7,7 @@
 //akhir bulan nasabah berada di atas Rp 10.000.000, maka nasabah tersebut dibebaskan dari biaya admin, namun jika saldonya di bawah atau 
 //sama dengan Rp 10.000.000, maka sistem akan memotong saldo sebesar Rp 50.000. Anda diminta untuk membantu tim developer Bank Gibran Jaya 
 //mengimplementasikan kelas baru ini ke dalam arsitektur sistem yang sudah ada.
+
+#include <iostream>
+#include <string>
+using namespace std;
