@@ -73,3 +73,35 @@ public:
         }
     }
 };
+
+int main() {
+
+    // Pointer base class
+    RekeningBank* rekening1 = new RekeningSyariah("Faza", 5000000);
+    RekeningBank* rekening2 = new RekeningKonvensional("Viranza", 7000000);
+    RekeningBank* rekening3 = new RekeningPremium("Gibran", 9000000);
+    RekeningBank* rekening4 = new RekeningPremium("Jaya", 15000000);
+
+    cout << "=== Rekening Syariah ===" << endl;
+    rekening1->potongAdmin();
+    rekening1->tampilkanSaldo();
+
+    cout << "\n=== Rekening Konvensional ===" << endl;
+    rekening2->potongAdmin();
+    rekening2->tampilkanSaldo();
+
+    cout << "\n=== Rekening Premium 1 ===" << endl;
+    rekening3->potongAdmin();
+    rekening3->tampilkanSaldo();
+
+    cout << "\n=== Rekening Premium 2 ===" << endl;
+    rekening4->potongAdmin();
+    rekening4->tampilkanSaldo();
+
+    delete rekening1;
+    delete rekening2;
+    delete rekening3;
+    delete rekening4;
+
+    return 0;
+}
